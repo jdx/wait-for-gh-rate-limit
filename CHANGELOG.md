@@ -1,3 +1,8 @@
+## [1.1.3] - 2026-12-24
+
+### ⚙️ Miscellaneous Tasks
+
+- Label release PRs (#12)
 ## [1.1.2] - 2026-07-06
 
 ### 🐛 Bug Fixes
@@ -9,6 +14,7 @@
 - Set dev profile debug to 1 (#7)
 - Bump GitHub API to 2026-03-10 (#8)
 - Add release automation (#9)
+- Release v1.1.2 (#11)
 ## [1.1.1] - 2026-01-07
 
 ### 🐛 Bug Fixes
