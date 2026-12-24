@@ -43,6 +43,6 @@ git checkout -B release
 git commit -m "chore: release $version"
 git push origin release --force
 
-if ! gh pr create --title "chore: release $version" --body "$pr_body"; then
-  gh pr edit release --title "chore: release $version" --body "$pr_body"
+if ! gh pr create --title "chore: release $version" --body "$pr_body" --label release; then
+  gh pr edit release --title "chore: release $version" --body "$pr_body" --add-label release
 fi
