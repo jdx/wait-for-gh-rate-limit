@@ -1,8 +1,15 @@
-## [1.1.3] - 2026-12-24
+## [1.1.4] - 2027-01-01
+
+### ⚙️ Miscellaneous Tasks
+
+- *(license)* Extend copyright through 2027 (#14)
+- Lock action commits for tests and releases (#16)
+## [1.1.3] - 2026-12-25
 
 ### ⚙️ Miscellaneous Tasks
 
 - Label release PRs (#12)
+- Release v1.1.3 (#13)
 ## [1.1.2] - 2026-07-06
 
 ### 🐛 Bug Fixes
